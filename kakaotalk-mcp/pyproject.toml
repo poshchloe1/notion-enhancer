@@ -1,0 +1,25 @@
+[project]
+name = "kakaotalk-mcp"
+version = "0.1.0"
+description = "카카오톡에서 내보낸 대화와 첨부파일을 읽는 로컬 MCP 서버 (읽기 전용)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2.4,<3",
+    "olefile>=0.47",
+    "openpyxl>=3.1",
+    "pillow>=11",
+    "pypdfium2>=4.30",
+    "python-docx>=1.1",
+    "python-pptx>=1.0",
+]
+
+[project.scripts]
+kakaotalk-mcp = "kakaotalk_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
